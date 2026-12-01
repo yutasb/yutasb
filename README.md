@@ -8,45 +8,44 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                15692 commits       █████████░░░░░░░░░░░░░░░░   37.17 % 
-🌆 Daytime                11884 commits       ███████░░░░░░░░░░░░░░░░░░   28.15 % 
-🌃 Evening                12014 commits       ███████░░░░░░░░░░░░░░░░░░   28.46 % 
-🌙 Night                  2623 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
+🌞 Morning                16645 commits       █████████░░░░░░░░░░░░░░░░   37.06 % 
+🌆 Daytime                12671 commits       ███████░░░░░░░░░░░░░░░░░░   28.22 % 
+🌃 Evening                12824 commits       ███████░░░░░░░░░░░░░░░░░░   28.56 % 
+🌙 Night                  2768 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
 ```
-📅 **I'm Most Productive on Sunday** 
+📅 **I'm Most Productive on Saturday** 
 
 ```text
-Monday                   5820 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-Tuesday                  4627 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
-Wednesday                4044 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.58 % 
-Thursday                 3978 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
-Friday                   5421 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
-Saturday                 9074 commits        █████░░░░░░░░░░░░░░░░░░░░   21.50 % 
-Sunday                   9249 commits        █████░░░░░░░░░░░░░░░░░░░░   21.91 % 
+Monday                   6212 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
+Tuesday                  5143 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
+Wednesday                4327 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.64 % 
+Thursday                 4147 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
+Friday                   5742 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.79 % 
+Saturday                 9673 commits        █████░░░░░░░░░░░░░░░░░░░░   21.54 % 
+Sunday                   9664 commits        █████░░░░░░░░░░░░░░░░░░░░   21.52 % 
 ```
 
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 39 mins (93.98%)
+⏱ AI Coding Time: 1 hr 53 mins (95.74%)
 
-✍️ 2,464 lines written by AI, 4 lines written by hand (99.84% AI-written)
+✍️ 1,239 lines written by AI, 2 lines written by hand (99.84% AI-written)
 
-🔤 1,107,581 Input Tokens, 288,692 Output Tokens
+🔤 1,119,744 Input Tokens, 150,058 Output Tokens
 
-💵 $19.52 Estimated AI Cost This Week
+💵 $11.85 Estimated AI Cost This Week
 
-🧠 11 AI Sessions, 91 AI Prompts
+🧠 7 AI Sessions, 37 AI Prompts
 
-Opus                     2,744 lines         █████████████████████████   100.00 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     1,499 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.84% of written lines came from AI
-📝 Concise Prompter — average 101 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 0.4% of changed lines were hand-edited
+📝 Concise Prompter — average 487 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.33% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -62,7 +61,7 @@ Go                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/11/2026 01:40:31 UTC
+ Last Updated on 01/12/2026 09:11:05 UTC
 <!--END_SECTION:waka-->
 
 
