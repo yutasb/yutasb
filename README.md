@@ -29,24 +29,24 @@ Sunday                   10281 commits       █████░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 37 mins (95.36%)
+⏱ AI Coding Time: 8 hrs 17 mins (94.65%)
 
-✍️ 6,503 lines written by AI, 37 lines written by hand (99.43% AI-written)
+✍️ 5,870 lines written by AI, 37 lines written by hand (99.37% AI-written)
 
-🔤 4,423,269 Input Tokens, 1,009,996 Output Tokens
+🔤 3,730,346 Input Tokens, 865,955 Output Tokens
 
-💵 $81.03 Estimated AI Cost This Week
+💵 $69.32 Estimated AI Cost This Week
 
-🧠 28 AI Sessions, 222 AI Prompts
+🧠 23 AI Sessions, 193 AI Prompts
 
-Opus                     7,188 lines         █████████████████████████   100.00 % 
+Opus                     6,525 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.43% of written lines came from AI
-📄 Detailed Prompter — average 887 characters per prompt
+🤖 AI-Driven — 99.37% of written lines came from AI
+📄 Detailed Prompter — average 952 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 1.13% of changed lines were hand-edited
+🚀 High AI Trust — 1.24% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -62,7 +62,7 @@ Go                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 06:40:00 UTC
+ Last Updated on 09/12/2026 04:25:09 UTC
 <!--END_SECTION:waka-->
 
 
