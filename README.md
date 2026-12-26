@@ -29,24 +29,24 @@ Sunday                   11986 commits       █████░░░░░░�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 15 mins (100.0%)
+⏱ AI Coding Time: 9 hrs 3 mins (100.0%)
 
-✍️ 1,210 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 822 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 9,425,781 Input Tokens, 1,153,805 Output Tokens
+🔤 8,317,398 Input Tokens, 923,679 Output Tokens
 
-💵 $281.65 Estimated AI Cost This Week
+💵 $228.20 Estimated AI Cost This Week
 
-🧠 61 AI Sessions, 483 AI Prompts
+🧠 51 AI Sessions, 375 AI Prompts
 
-Opus                     809 lines           ████████████████░░░░░░░░░   63.01 % 
-GPT                      475 lines           █████████░░░░░░░░░░░░░░░░   36.99 % 
+GPT                      475 lines           ██████████████░░░░░░░░░░░   54.29 % 
+Opus                     400 lines           ███████████░░░░░░░░░░░░░░   45.71 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 446 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
+📝 Concise Prompter — average 447 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -63,7 +63,7 @@ Go                       1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 23:41:41 UTC
+ Last Updated on 26/12/2026 23:07:23 UTC
 <!--END_SECTION:waka-->
 
 
